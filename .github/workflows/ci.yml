@@ -1,0 +1,20 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;36.0.0" "platforms;android-34"
+      - run: KEYSTORE="$GITHUB_WORKSPACE/debug.keystore" ./build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dts-persist-apk
+          path: build/out/dts-persist.apk

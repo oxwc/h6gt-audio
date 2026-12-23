@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- Rounded square, dark fill, red stroke: mirrors res/drawable/ic_launcher.xml -->
+  <rect x="5" y="5" width="98" height="98" rx="19" fill="#14161A" stroke="#B71C1C" stroke-width="3"/>
+  <!-- Left and right EQ bars (silver) -->
+  <path fill="#D7DCE2"
+        d="M32,56 H36 Q41,56 41,61 V77 Q41,82 36,82 H32 Q27,82 27,77 V61 Q27,56 32,56 Z M72,43 H76 Q81,43 81,48 V77 Q81,82 76,82 H72 Q67,82 67,77 V48 Q67,43 72,43 Z"/>
+  <!-- Centre EQ bar (red, tallest) -->
+  <path fill="#D32F2F"
+        d="M52,28 H56 Q61,28 61,33 V77 Q61,82 56,82 H52 Q47,82 47,77 V33 Q47,28 52,28 Z"/>
+</svg>

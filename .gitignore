@@ -1,0 +1,10 @@
+# Build artifacts & release assets
+build/
+*.apk
+*.idsig
+!debug.keystore
+
+# OS / caches
+.DS_Store
+__pycache__/
+*.pyc
